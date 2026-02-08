@@ -1,0 +1,33 @@
+<div class="main">
+  <div class="row">
+    <div class="col-md-6">
+      <img src="images/login.jpg" alt="image" class="image_login">
+    </div>
+    <div class="inputs col-md-6 col-12">
+      <form [formGroup]="regiaterForm" (ngSubmit)="Register(regiaterForm)">
+        <img src="images/Logo.png" alt="image" class="logo_login">
+        <div class="main_inputs">
+          <p class="welcome_span">Create new account</p>
+          <p class="login_span">Register</p>
+          <div>
+            <div class="names">
+              <input placeholder="first name" id="first_name" formControlName="first_name">
+              <input placeholder="last name" id="second_name" formControlName="last_name">
+            </div>
+            <span>E-mail</span>
+            <input type="text" formControlName="email" placeholder="Email">
+            <span>Password</span>
+            <input type="password" formControlName="password" placeholder="password">
+            <span>Role</span>
+            <select id="role" formControlName="role" class="drop_down">
+              <option value="Customer">Customer</option>
+              <option value="Admin">Admin</option>
+            </select>
+          </div>
+        </div>
+        <button class="login_reg">Register</button>
+      </form>
+      <button class="login_reg" [routerLink]="['/Auth/Login']">Login</button>
+    </div>
+  </div>
+</div>

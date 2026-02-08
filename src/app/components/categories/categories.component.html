@@ -1,0 +1,24 @@
+<div style="overflow: hidden;">
+    <div class="container">
+        <div class="row main">
+            <div class="title">
+                <span class="sign"></span>
+                <span class="cat_title">Categories</span>
+                <span class="back"><i class="fa-solid fa-arrow-left"></i></span>
+                <span class="next"><i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+        </div>
+        <p class="title2">Explore our Top Categories</p>
+        <div class="main2">
+            <div class="row d-flex justify-content-center align-items-center">
+                <div class="category col-lg-3 col-md-6 col-12" *ngFor="let category of categories | slice:1:4">
+                    <img [src]="category.books[0]?.image || 'images/book.jpg'" alt="Category Image">
+                    <p class="cat_name">{{ category.title }}</p>
+                </div>
+            </div>
+            <div style="display: flex; align-items: center;justify-content: center;">
+                <button class="view-btn">View More <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,185 @@
+.main {
+    background-color: whitesmoke;
+    margin-bottom: 100px;
+}
+
+.book-color img {
+    width: 180px;
+    height: 200px;
+}
+
+.book-color {
+    background-color: white;
+    width: 220px;
+    height: 240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.book {
+    margin-left: 20px;
+    padding-bottom: 40px;
+}
+
+.main-books {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.title {
+    padding-top: 30px;
+    text-align: center;
+    color: rgba(122, 122, 122, 1);
+    text-transform: uppercase;
+}
+
+.title2 {
+    text-align: center;
+    font-size: 25px;
+    color: rgb(52, 38, 204);
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.view-btn {
+    background-color: transparent;
+    color: orangered;
+    border: none;
+    margin-right: 50px;
+    padding-bottom: 30px;
+}
+
+.center {
+    text-align: center;
+}
+
+.par1 {
+    color: rgba(57, 50, 128, 1);
+    font-weight: bold;
+}
+
+.par2 {
+    color: rgba(136, 136, 136, 1);
+}
+
+.par3 {
+    color: rgba(237, 85, 59, 1);
+}
+
+.header {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to right, rgba(255, 229, 229, 1), rgba(245, 255, 254, 1));
+}
+
+.image img {
+    width: 40px;
+    height: 45px;
+    margin-left: 480px;
+    margin-right: 250px;
+}
+
+@media(max-width:800px) {
+    .image img {
+        margin-left: 100px;
+        margin-right: 50px;
+    }
+}
+
+.nav-logo {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    font-size: 25px;
+}
+
+.rectangle img {
+    width: 50px;
+    height: 40px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.nav-logo .nav-item .nav-link {
+    color: black !important;
+}
+
+.image img {
+    margin-top: 10px;
+}
+
+.word {
+    width: 230px;
+    display: inline-block;
+    color: rgb(12, 12, 156);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.shape {
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(12, 12, 156);
+    cursor: pointer;
+}
+
+hr {
+    font-size: 40px;
+}
+
+.inputs input {
+    width: 100px;
+}
+
+.inputs span {
+    font-size: 20px;
+    color: rgb(12, 12, 156);
+    font-weight: bold;
+}
+
+.filter {
+    background-color: rgb(12, 12, 156);
+    color: white;
+}
+
+.btn-filter {
+    background-color: rgb(12, 12, 156);
+    color: white;
+    width: 90%;
+    margin-left: 10px;
+    margin-top: 20px;
+}
+
+.pagination{
+   margin-top: 20px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.pagination button {
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    background-color: white;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+
+.pagination button.active {
+    background-color: #ff7b00;
+    color: white;
+    border-color: #333;
+}
+
+.pagination i {
+    cursor: pointer;
+    margin-top: 10px;
+    color: #ff7b00;
+    margin-right: 20px;
+}

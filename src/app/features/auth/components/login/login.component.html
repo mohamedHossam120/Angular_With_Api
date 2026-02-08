@@ -1,0 +1,24 @@
+<div class="main">
+  <div class="row">
+    <div class="col-md-6">
+      <img src="images/login.jpg" alt="image" class="image_login">
+    </div>
+    <div class="inputs col-md-6 col-12">
+      <form [formGroup]="loginForm" (ngSubmit)="onLogin(loginForm)">
+        <img src="images/Logo.png" alt="image" class="logo_login">
+        <div class="main_inputs">
+          <p class="welcome_span">Welcome back!</p>
+          <p class="login_span">Login to your account</p>
+          <div>
+            <span>E-mail</span>
+            <input type="text" formControlName="email">
+            <span>password</span>
+            <input type="password" formControlName="password">
+          </div>
+        </div>
+        <button type="submit" class="login_inp">Login</button>
+      </form>
+      <button class="login_reg">Register</button>
+    </div>
+  </div>
+</div>

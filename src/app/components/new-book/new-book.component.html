@@ -1,0 +1,19 @@
+<div class="main" id="appNewBook">
+    <p class="title">Some quality items</p>
+    <p class="title2">New Release Books</p>
+    <div class="main-books">
+        <div class="book" *ngFor="let book of data | slice:0:4">
+            <div class="book-color">
+                <img [src]="book.image" [alt]="book.name" />
+            </div>
+            <div class="center">
+                <p class="par1">{{ book.name }}</p>
+                <p class="par2">{{ book.author }}</p>
+                <p class="par3">$ {{ book.price }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="d-flex justify-content-end">
+        <button class="view-btn"  [routerLink]="['/Home/Products']">View all products <i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+</div>

@@ -1,0 +1,33 @@
+.navbar{
+    background-color: rgba(57, 50, 128, 1);
+    color: white;
+}
+.navbar-brand{
+    font-size: 16px;
+    display: inline-block;
+    cursor: pointer;
+}
+.fa-phone{
+    display: inline-block;
+    margin-right: 10px;
+    margin-left: 100px;
+    cursor: pointer;
+}
+.logos span{
+    margin-right: 15px;
+    display: inline-block;
+    cursor: pointer;
+}
+.logos{
+    margin-left: 700px;
+}
+@media (max-width: 900px) {
+  .logos {
+    margin-left: 100px;
+    margin-top: 15px;
+  }
+  .logos span i {
+    display: block;
+    font-size: 20px;
+  }
+}

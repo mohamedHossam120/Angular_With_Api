@@ -1,0 +1,119 @@
+<div class="container">
+    <div class="nav">
+        <span class="rectangle" [routerLink]="['/Home']"><img src="images/vector2.jpg"></span>
+        <span class="image"><img src="images/person-logo.png"></span>
+        <ul class="nav-logo">
+            <li class="nav-item">
+                <a class="nav-link person" id="font-logo"><i class="fa-regular fa-circle-user"></i></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" id="font-logo"><i class="fa fa-bag-shopping"></i></a>
+            </li>
+        </ul>
+    </div>
+</div>
+<div class="header">
+    HOME / Cart
+</div>
+<div class="container">
+    <div class="row">
+        <div class="col-lg-6 col-12">
+            <h3>Peoduct Details</h3>
+            <div class="table-wrapper">
+                <div class="table-responsive">
+                    <table class="table table-bordered">
+                        <thead>
+                            <tr>
+                                <th>NUM</th>
+                                <th>Book</th>
+                                <th>Name</th>
+                                <th>Amount</th>
+                                <th>Cost</th>
+                                <th>Subtotal</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr *ngFor="let item of cartItems; let i = index">
+                                <td>{{ i + 1 }}</td>
+                                <td>
+                                    <img src="images/book.jpg" style="width: 50px; height: 50px;">
+                                </td>
+                                <td>{{ 'My Book Cover ' + i }}</td>
+                                <td class="quantity">{{ item.quantity }}</td>
+                                <td>{{ 1000+i }}</td>
+                                <td class="subtotal">
+                                    <div style="display: flex;">
+                                        <p>AED</p>
+                                        <p><i class="fa-solid fa-square-xmark" style="cursor: pointer;"></i>
+                                        </p>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+        <div class="col-lg-5 col-12 right">
+            <div class="table-wrapper cost">
+                <p>Card Total Cost</p>
+                <hr>
+                <table class="table table-bordered">
+                    <div class="total">
+                        <span class="span-one">Total</span>
+                        <span>36 AED</span>
+                    </div>
+                    <hr>
+                    <div class="tax">
+                        <span class="span-one">Tax</span>
+                        <span>1.6 AED</span>
+                    </div>
+                    <hr>
+                    <div class="total-cost">
+                        <span class="span-one">Total Cost</span>
+                        <span>37.6</span>
+                    </div>
+                </table>
+            </div>
+            <div>
+                <button class="btn-proced"><span style="margin-right: 10px;">Proced</span><i
+                        class="fa-solid fa-cart-shopping"></i></button>
+            </div>
+        </div>
+        <div class="col-12" style="margin-top: 30px; color: white;">
+            <div class="col-lg-8 col-12">
+                <div class="table-wrapper product-details">
+                    <p>Shipping Data</p>
+                    <div class="row">
+                        <div class="col-lg-6 col-12">
+                            <span style="display: block;">User Name</span>
+                            <input placeholder="User Name">
+                        </div>
+                        <div class="col-lg-6 col-12">
+                            <span style="display: block;">E-mail</span>
+                            <input placeholder="E-mail">
+                        </div>
+                        <div class="col-lg-6 col-12">
+                            <span style="display: block;">City</span>
+                            <input placeholder="City">
+                        </div>
+                        <div class="col-lg-6 col-12">
+                            <span style="display: block;">Country</span>
+                            <input placeholder="Country">
+                        </div>
+                        <div class="col-lg-6 col-12">
+                            <span style="display: block;">Address</span>
+                            <input placeholder="Address">
+                        </div>
+                        <div class="col-lg-6 col-12">
+                            <span style="display: block;">Phone number</span>
+                            <input placeholder="Phone Number">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<app-footer></app-footer>

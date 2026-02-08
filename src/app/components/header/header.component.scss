@@ -1,0 +1,38 @@
+.header {
+    margin-top: 10px;
+}
+
+.navbar-brand img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-left: 100px;
+}
+
+.home {
+    display: inline-block;
+}
+
+@media(min-width:1000px) {
+    .home {
+        margin-left: 300px;
+    }
+    .blog{
+        margin-right: 200px;
+    }
+}
+.navbar-nav .nav-link {
+  color: black;
+  font-size: 17px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+#font-logo{
+    font-size: 20px;
+}
+.soft_red{
+  color: #ff7f7f !important;
+}
+.fa-bag-shopping{
+    cursor: pointer;
+}

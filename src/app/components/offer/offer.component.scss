@@ -1,0 +1,102 @@
+.container{
+    overflow: hidden;
+    background-color: rgba(237, 85, 59, .2);
+    padding: 30px;
+}
+.dead_line{
+    display: flex;
+    font-weight:bold;
+}
+.dead_line div{
+    margin-right: 30px;
+    text-transform: uppercase;
+}
+.day,.hour,.minute,.second{
+    color: orangered;
+    font-size: 22px;
+    font-weight: bold;
+}
+.image{
+    width: 500px;
+    height: 300px;
+    margin-left: 30px;
+    margin-top: 100px;
+}
+.paragraph{
+    margin-top: 40px;
+    margin-left: 50px;
+}
+.par1{
+    color: rgba(70, 60, 116, 1);
+    font-size: 32px;
+    font-weight: bold;
+}
+.par2{
+    color: rgba(57, 50, 128, 1);
+    font-size: 17px;
+}
+.subscribe-outer{
+    height: 50vh;
+    background-color: rgba(253, 51, 15, 0.2);
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 50;
+    position: relative;
+    flex-direction: column;
+}
+@media(max-width:1000px){
+    .subscribe-outer{
+        position: static;
+    }
+}
+.subscribe-inner{
+    background-color: rgba(237, 85, 59, 1);
+    width: 80%;
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+    flex-direction: column;
+}
+.subscibe{
+    font-size: 40px;
+    margin-top: 4vh;
+}
+.sub-box{
+    width: max-content;
+    padding: 0px 50px;
+    height: 70px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    bottom: 10px;
+}
+@media(max-width:1000px){
+    .sub-box{
+        position: static;
+        margin-top: 10px;
+    }
+}
+.sub-inner-box{
+    padding-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.sub-btn{
+    background-color: orangered;
+    margin-left: 30px;
+    display: inline-block;
+    padding: 5px 20px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+.sub-inner-box .email{
+   height: 40px;
+   width: 300px;
+   border: 2px rgb(148, 148, 148) solid;
+}

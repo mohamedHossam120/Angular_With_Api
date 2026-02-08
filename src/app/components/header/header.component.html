@@ -1,0 +1,31 @@
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+        <span class="navbar-brand"><img src="images/vector2.jpg"></span>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link home" routerLink="/Home" routerLinkActive="soft_red">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/About" routerLinkActive="soft_red">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/Home/Products" routerLinkActive="soft_red">Books</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#appNewBook" class="nav-link blog">New Release</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link person" id="font-logo"><i class="fa-regular fa-circle-user"></i></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" id="font-logo" [routerLink]="['/Home/Cart']"><i class="fa fa-bag-shopping"></i></a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>

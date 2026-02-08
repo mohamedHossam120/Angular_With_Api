@@ -1,0 +1,46 @@
+<div class="container">
+    <div class="nav">
+        <span class="rectangle" routerLink="/Home"><img src="images/vector2.jpg"></span>
+        <span class="image"><img src="images/person-logo.png"></span>
+        <ul class="nav-logo">
+            <li class="nav-item">
+                <a class="nav-link person" id="font-logo"><i class="fa-regular fa-circle-user"></i></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link"  id="font-logo" style="cursor: pointer;"><i class="fa fa-bag-shopping"[routerLink]="['/Home/Cart']"></i></a>
+            </li>
+        </ul>
+    </div>
+</div>
+<div class="header">
+    HOME / PRODUCTS
+</div>
+<div class="container">
+    <div class="row">
+        <div class="col-lg-12">
+            <div class="main">
+                <div class="main-books" style="margin-top: 50px; padding-top: 20px;">
+                    <div class="book" *ngFor="let book of paginatedBooks">
+                        <div class="book-color">
+                            <img [src]="book.image" [alt]="book.name" />
+                        </div>
+                        <div class="center">
+                            <p class="par1">{{ book.name }}</p>
+                            <p class="par2">{{ book.author }}</p>
+                            <p class="par3">$ {{ book.price }}</p>
+                            <button class="btn btn-primary" (click)="addTothisCart(book._id,1)">Add To Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pagination">
+                    <button *ngFor="let page of totalPages" (click)="changePage(page)"
+                        [class.active]="page === currentPage" class="page-button">
+                        {{ page }}
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<app-footer></app-footer>
